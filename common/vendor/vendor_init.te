@@ -2,7 +2,8 @@
 set_prop(vendor_init, vendor_fm_radio_app_prop)
 
 # NFC
-set_prop(vendor_init, vendor_persist_nfc_prop)
+# vendor_persist_nfc_prop is system_restricted in QCOM sepolicy and cannot be
+# set from vendor_init.
 
 # To write to VM nodes
 allow vendor_init proc_dirty:file w_file_perms;
